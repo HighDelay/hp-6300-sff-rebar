@@ -1,0 +1,5 @@
+00000000:00000fff fd
+00001000:00002fff gbe
+00003000:00a8ffff me
+00a90000:00ffffff bios
+00af0000:00eaffff dxe
